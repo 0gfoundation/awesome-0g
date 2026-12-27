@@ -178,7 +178,7 @@ All posts at [0g.ai/blog](https://0g.ai/blog).
 | Channel | Link |
 |---------|------|
 | GitHub | [github.com/0gfoundation](https://github.com/0gfoundation) |
-| Discord | [discord.gg/0glabs](https://discord.gg/0glabs) |
+| Discord | [discord.gg/Mc6WUTe9Y8](https://discord.gg/Mc6WUTe9Y8) |
 | Twitter / X | [@0g_labs](https://twitter.com/0G_labs) |
 | Blog | [0g.ai/blog](https://0g.ai/blog) |
 | Docs | [docs.0g.ai](https://docs.0g.ai/) |
