@@ -40,4 +40,4 @@ This repo is a **tooling and resource hub** — not a project showcase. Contribu
 
 ## Need Help?
 
-Feel free to open an issue if you have questions about contributing, or reach out on [Discord](https://discord.gg/0glabs).
+Feel free to open an issue if you have questions about contributing, or reach out on [Discord](https://discord.gg/Mc6WUTe9Y8).
